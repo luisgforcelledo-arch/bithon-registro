@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ámbar Fest · Staff</title>
+<title>Ámbar Fest 5K · Staff</title>
 <meta name="theme-color" content="#052F35">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -15,18 +15,21 @@
 :root{--bg:#052F35;--card:#0A4148;--line:#1F6B6E;--or:#F7704B;--am:#EEB257;--te:#2BB3A0;--ink:#F2F7F6;--mu:#A9C7C3;--red:#E5484D}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif}
+body{background:url(bg.jpg) center top/cover fixed,var(--bg)}
 h1,h2,h3{font-family:'Barlow Condensed',Barlow,sans-serif;font-style:italic;font-weight:800;margin:0;line-height:1.05}
-h2{font-size:28px;margin:6px 0 12px}h3{font-size:20px}
+h2{font-size:28px;margin:8px 0 12px}h3{font-size:20px}
 a{color:var(--am)}
 button,input,select,textarea{font:inherit;font-size:16px}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px 120px}
-header{position:sticky;top:0;z-index:20;background:linear-gradient(#052F35,#052F35ee);padding:10px 16px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
-header img{height:36px}header .who{margin-left:auto;text-align:right;font-size:13px;color:var(--mu);line-height:1.2}
-.chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 130px}
+header{position:sticky;top:0;z-index:20;background:#052F35f2;backdrop-filter:blur(6px);padding:8px 16px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+header img{height:44px}header .who{margin-left:auto;text-align:right;font-size:13px;color:var(--mu);line-height:1.25;cursor:pointer}
+.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700;background:var(--line);color:var(--ink)}
+.lv-admin{background:var(--or);color:#fff}.lv-organizacion{background:var(--am);color:#052F35}.lv-voluntario{background:var(--te);color:#032}
 .chip.ok{background:var(--te);color:#032}.chip.off{background:#3a4a4c;color:var(--mu)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.card{background:#0A4148ee;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border-radius:12px;border:0;background:var(--or);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
-.btn.sec{background:var(--line)}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn.full{width:100%}
+.btn.sec{background:var(--line)}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn.full{width:100%}.btn.sm{min-height:38px;padding:6px 12px;font-size:14px}
+.btn.red{background:var(--red);color:#fff;border-color:var(--red)}.btn.ok{background:var(--te);color:#032}
 label{display:block;font-size:14px;color:var(--mu);margin:10px 0 4px}
 input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:#06363C;color:var(--ink)}
 input:focus,select:focus,textarea:focus,.btn:focus-visible{outline:2px solid var(--am);outline-offset:2px}
@@ -44,76 +47,79 @@ nav.tabs button.on{color:var(--am)}
 .kind button.sel{border-color:#fff;box-shadow:0 0 0 3px #fff4}
 .k-emergencia{background:var(--red)}.k-urgencia{background:#D9822B}.k-apoyo{background:#2F7FA8}
 .tl{list-style:none;margin:0;padding:0}
-.tl li{display:flex;gap:12px;padding:9px 12px;border-radius:12px;margin:6px 0;background:var(--card);border:1px solid var(--line)}
-.tl li b{width:96px;flex:none;color:var(--am);font-style:italic}
+.tl li{display:flex;gap:12px;padding:9px 12px;border-radius:12px;margin:6px 0;background:#0A4148ee;border:1px solid var(--line)}
+.tl li b{width:72px;flex:none;color:var(--am);font-style:italic}
 .tl li.big{border-color:var(--or)}.tl li.big span{font-weight:700}
-.tl li.now{outline:2px solid var(--te)}.tl li.past{opacity:.5}
-.tl li.bus b{color:var(--te)}
-.contacts a.c{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--line);margin:8px 0;color:var(--ink);text-decoration:none}
+.tl li.now{outline:2px solid var(--te)}.tl li.past{opacity:.5}.tl li.bus b{color:var(--te)}
+.contacts a.c{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:#0A4148ee;border:1px solid var(--line);margin:8px 0;color:var(--ink);text-decoration:none}
 .contacts a.c i{font-style:normal;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--line);font-weight:800;flex:none}
-.contacts a.c span{flex:1}.contacts a.c small{display:block;color:var(--mu)}
-.contacts a.c em{font-style:normal;font-weight:700;color:var(--am)}
+.contacts a.c span{flex:1}.contacts a.c small{display:block;color:var(--mu)}.contacts a.c em{font-style:normal;font-weight:700;color:var(--am)}
 .em a.c i{background:var(--red)}
 .seg{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
-.seg button{flex:none;padding:10px 14px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font-weight:700;cursor:pointer}
+.seg button{flex:none;padding:10px 14px;border-radius:99px;border:1px solid var(--line);background:#0A4148;color:var(--ink);font-weight:700;cursor:pointer}
 .seg button.on{background:var(--am);color:#052F35;border-color:var(--am)}
-.plist{list-style:none;padding:0;margin:8px 0}
+.plist{list-style:none;padding:0;margin:8px 0;background:#0A4148cc;border-radius:14px}
 .plist li{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center}
-.plist li .k{margin-left:auto;text-align:right;font-size:13px;color:var(--mu)}
+.plist li .k{margin-left:auto;text-align:right;font-size:13px;color:var(--mu);flex:none}
 .plist li .k b{display:block;color:var(--am);font-size:16px}
+.pos{width:34px;height:34px;border-radius:50%;background:var(--or);display:grid;place-items:center;font-weight:800;flex:none}
 .tag{font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--line);margin-left:6px;vertical-align:2px}
 .pts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
-.pt{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.pt{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;background:#0A4148ee;border:1px solid var(--line)}
 .pt i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--or);display:grid;place-items:center;font-weight:800;flex:none}
-.pt.me{border-color:var(--am);box-shadow:0 0 0 2px var(--am) inset}
-#map{height:56vh;border-radius:16px;border:1px solid var(--line);margin:8px 0}
-.al{border-left:0;padding:12px;border-radius:14px;margin:8px 0;background:var(--card);border:2px solid var(--line)}
-.al.emergencia{border-color:var(--red)}.al.urgencia{border-color:#D9822B}.al.apoyo{border-color:#2F7FA8}
-.al.done{opacity:.55}
+#map{height:62vh;border-radius:16px;border:1px solid var(--line);margin:8px 0}
+.al{padding:12px;border-radius:14px;margin:8px 0;background:#0A4148ee;border:2px solid var(--line)}
+.al.emergencia{border-color:var(--red)}.al.urgencia{border-color:#D9822B}.al.apoyo{border-color:#2F7FA8}.al.done{opacity:.55}
 .toast{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:60;background:var(--te);color:#032;padding:10px 16px;border-radius:12px;font-weight:700;display:none;max-width:90vw}
-.alarm{cursor:pointer;position:fixed;left:0;right:0;top:0;z-index:70;background:var(--red);color:#fff;padding:14px 16px;font-weight:800;display:none;animation:blink 1s infinite}
+#topbar{position:sticky;top:61px;z-index:19}
+.alarm{background:var(--red);color:#fff;padding:12px 16px;font-weight:800;cursor:pointer;animation:blink 1s infinite}
 @keyframes blink{50%{background:#a51d22}}
+.notice{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;font-weight:700;background:var(--am);color:#052F35;border-bottom:1px solid #0003}
+.notice.urgente{background:var(--or);color:#fff}
+.notice span{flex:1}.notice small{display:block;font-weight:500;opacity:.8}
+.notice button{background:#0002;border:0;color:inherit;border-radius:8px;width:34px;height:34px;font-weight:800;cursor:pointer;flex:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .hide{display:none!important}
-.hero{border-radius:16px;overflow:hidden;margin:12px 0;border:1px solid var(--line)}.hero img{width:100%;display:block}
-.dot{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:-1px}
+.hero{border-radius:18px;overflow:hidden;margin:12px 0;border:1px solid var(--line)}
+.hero img{width:100%;display:block}
+.biglogo{display:block;width:min(70%,320px);margin:24px auto 8px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:-1px;flex:none}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mu)}
+.leaflet-tooltip{font-weight:700}
+.arr{min-width:110px;flex:none}
 </style>
 </head>
 <body>
-<div class="alarm" id="alarm"></div>
 <div class="toast" id="toast"></div>
 <header>
   <img src="logo.png" alt="Ámbar Fest 5K">
   <div class="who" id="who"></div>
 </header>
+<div id="topbar"><div class="alarm hide" id="alarm"></div><div id="notices"></div></div>
 
 <div class="wrap">
 
-<!-- LOGIN -->
 <section id="v-login" class="hide">
+  <img class="biglogo" src="logo.png" alt="Ámbar Fest 5K">
   <div class="hero"><img src="banner.jpg" alt="Personal y voluntarios de Ámbar Fest"></div>
   <h2>Registro de personal</h2>
-  <p class="muted">Solo para voluntarios y organizadores del Ámbar Fest 2026. Pide el código de acceso a tu coordinador.</p>
+  <p class="muted">Ingresa con el código que te dio tu coordinador. El código define si entras como voluntario, organización o administrador.</p>
   <form id="f-reg" class="card">
-    <label for="r-code">Código de acceso</label><input id="r-code" autocomplete="off" required>
+    <label for="r-code">Código de acceso</label><input id="r-code" autocomplete="off" autocapitalize="characters" required>
     <label for="r-name">Nombre y apellido</label><input id="r-name" autocomplete="name" required>
     <label for="r-phone">Celular</label><input id="r-phone" type="tel" inputmode="tel" autocomplete="tel" required>
-    <div class="row">
-      <div><label for="r-role">Función</label><select id="r-role"></select></div>
-      <div><label for="r-punto">Puesto asignado</label><select id="r-punto"></select></div>
-    </div>
     <label style="display:flex;gap:10px;align-items:flex-start;color:var(--ink);margin-top:14px">
       <input type="checkbox" id="r-consent" checked style="width:22px;height:22px;flex:none;margin-top:2px">
-      <span>Autorizo compartir mi ubicación con la organización <b>solo durante el evento y mientras tenga esta página abierta</b>, para coordinación y seguridad.</span>
+      <span>Autorizo compartir mi ubicación con el equipo del evento <b>solo durante el evento y mientras tenga esta página abierta</b>, para coordinación y seguridad.</span>
     </label>
     <p class="muted" id="r-err" style="color:#ff9b9b"></p>
     <button class="btn full" type="submit">Ingresar</button>
   </form>
 </section>
 
-<!-- INICIO -->
 <section id="v-home" class="hide">
-  <div class="card" id="loc-card">
+  <div class="hero"><img src="banner.jpg" alt="Ámbar Fest 5K · Running 5K, Natación 2K, Paddle 4×1K"></div>
+  <div class="card">
     <div class="row" style="align-items:center">
       <div><h3>Mi ubicación</h3><div class="muted" id="loc-txt">Desactivada</div></div>
       <button class="btn sec" id="loc-btn" style="flex:0 0 auto">Activar</button>
@@ -125,29 +131,30 @@ nav.tabs button.on{color:var(--am)}
   <div id="locs"></div>
 </section>
 
-<!-- PRUEBAS -->
+<section id="v-mapa" class="hide">
+  <h2>Equipo en el mapa</h2>
+  <div class="legend"><span><span class="dot" style="background:#2BB3A0"></span>Voluntario</span><span><span class="dot" style="background:#EEB257"></span>Organización</span><span><span class="dot" style="background:#F7704B"></span>Administrador</span><span><span class="dot" style="background:#6b7f84"></span>Sin señal reciente</span></div>
+  <div id="map"></div>
+  <p class="muted" id="map-txt"></p>
+</section>
+
 <section id="v-list" class="hide">
   <h2>Participantes</h2>
   <div class="seg" id="seg"></div>
+  <div class="seg hide" id="mode" style="margin-top:8px"><button data-m="lista" class="on">Lista</button><button data-m="llegadas">Llegadas registradas</button></div>
   <input id="q" type="search" placeholder="Buscar por nombre, DNI o N° de kit" style="margin-top:8px">
   <p class="muted" id="lcount"></p>
   <ul class="plist" id="plist"></ul>
-  <p class="muted">Los datos personales se muestran solo a organizadores. Úsalos únicamente para orientar al participante.</p>
+  <p class="muted" id="ptxt"></p>
 </section>
 
-<!-- PUESTOS -->
 <section id="v-puestos" class="hide">
-  <h2>Mi puesto</h2>
-  <div class="card" id="mi-puesto"></div>
-  <h3 style="margin:16px 0 8px">Running 5K · 14 puntos</h3>
+  <h2>Ruta del 5K · referencia</h2>
   <div class="pts" id="pts"></div>
-  <h3 style="margin:18px 0 8px">Fuera de ruta</h3>
-  <div class="pts" id="pts2"></div>
-  <div class="card"><b style="color:var(--am)">Fase 2 · cuando pase el último corredor</b>
+  <div class="card"><b style="color:var(--am)">Cuando pase el último corredor</b>
     <ul style="margin:8px 0 0;padding-left:20px" id="fase2"></ul></div>
 </section>
 
-<!-- CONTACTOS -->
 <section id="v-contacts" class="hide contacts">
   <h2>Emergencias</h2>
   <div class="em" id="c-em"></div>
@@ -156,17 +163,23 @@ nav.tabs button.on{color:var(--am)}
   <p class="muted">Si tu teléfono no abre la llamada, marca el número que aparece.</p>
 </section>
 
-<!-- CENTRAL (admin) -->
 <section id="v-admin" class="hide">
-  <h2>Central de operaciones</h2>
-  <div class="row">
-    <button class="btn sec" id="snd-btn">Activar sonido y avisos</button>
-    <span class="muted" id="adm-upd" style="align-self:center"></span>
+  <h2>Central · administrador</h2>
+  <div class="row"><button class="btn sec" id="snd-btn">Activar sonido y avisos</button><span class="muted" id="adm-upd" style="align-self:center"></span></div>
+  <div class="card">
+    <h3>Aviso para todos</h3>
+    <div class="seg" id="presets" style="margin:8px 0"></div>
+    <textarea id="n-msg" rows="2" placeholder="Escribe una orden o aviso general"></textarea>
+    <div class="row" style="margin-top:8px">
+      <select id="n-lv" style="flex:0 1 150px"><option value="info">Normal</option><option value="urgente">Urgente</option></select>
+      <button class="btn" id="n-send">Enviar a todos</button>
+      <button class="btn ghost" id="n-clear">Quitar avisos</button>
+    </div>
   </div>
-  <div id="map"></div>
-  <h3>Alertas</h3>
+  <div class="row" style="align-items:center;margin-top:8px"><h3 style="flex:1 1 auto">Alertas</h3><button class="btn red sm" id="a-off" style="flex:0 0 auto">Apagar todas las alertas</button></div>
   <div id="alerts"><p class="muted">Sin alertas.</p></div>
-  <h3 style="margin-top:16px">Personal registrado</h3>
+  <h3 style="margin-top:16px">Registro de personal</h3>
+  <p class="muted" id="st-sum"></p>
   <ul class="plist" id="staff"></ul>
 </section>
 </div>
@@ -183,10 +196,10 @@ nav.tabs button.on{color:var(--am)}
     <button class="k-apoyo" data-k="apoyo">APOYO<br><small>necesito ayuda</small></button>
   </div>
   <label for="s-note">Detalle (opcional)</label>
-  <textarea id="s-note" rows="2" placeholder="Ej.: corredor caído en punto 7, consciente"></textarea>
+  <textarea id="s-note" rows="2" placeholder="Ej.: corredor caído cerca de la Municipalidad, consciente"></textarea>
   <div class="row" style="margin-top:12px">
     <button class="btn ghost" id="s-cancel">Cancelar</button>
-    <button class="btn" id="s-send" style="background:var(--red)">Enviar alerta</button>
+    <button class="btn red" id="s-send">Enviar alerta</button>
   </div>
   <div id="s-after" class="hide card">
     <b>Alerta enviada.</b> <span class="muted">Si es emergencia médica, llama también:</span>
@@ -203,41 +216,42 @@ nav.tabs button.on{color:var(--am)}
 <script>
 {
 const SB = supabase.createClient('https://gttbftelpbcrgjneuhfp.supabase.co','sb_publishable_cF1ZtNMfaZWa09OSYH-LXA_Irx3Mes4',{auth:{persistSession:false}});
+const rpc = (fn,args) => SB.rpc(fn,args).then(r=>r, e=>({error:e}));
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tel = n => String(n).replace(/\D/g,'');
+const hhmm = t => new Date(t).toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
 const toast = (m,ms=2600) => { const t=$('#toast'); t.textContent=m; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none',ms); };
 const store = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}, del(k){try{localStorage.removeItem(k)}catch(e){}} };
+const LV = {voluntario:'Voluntario',organizacion:'Organización',admin:'Administrador'};
+const LVCOL = {voluntario:'#2BB3A0',organizacion:'#EEB257',admin:'#F7704B'};
+const KCOL = {emergencia:'#E5484D',urgencia:'#D9822B',apoyo:'#2F7FA8'};
 
-/* ---------- datos del evento ---------- */
-const ROLES = ['Voluntario','Responsable de área','Organizador','Staff médico','Seguridad','Otro'];
-const PUESTOS = ['Sin asignar','Punto 1 · curva de salida','Punto 2 · cruce km1/km5','Punto 3 · laguna','Punto 4 · paso km1→km2','Punto 5 · km2 Las Redes','Punto 6 · horquilla Municipalidad','Punto 7 · horquilla Municipalidad','Punto 8 · horquilla Municipalidad','Punto 9 · salida horquilla','Punto 10 · paso km2→km3','Punto 11 · retorno km3','Punto 12 · retorno km3','Punto 13 · curva El Bufadero','Punto 14 · malecón km5','Meta','Buses / embarque','Playa Sur (natación y paddle)','Festival','Apoyo móvil','Central'];
-const TL = [
- ['5:30','Convocatoria, asistencia y polo STAFF'],['5:45','Briefing: puestos, WhatsApp y seguridad'],['6:00','Montaje de vallas, conos y señalización'],
- ['6:45','Recorrido de verificación (Brandon + Nicolás)'],['7:15','Voluntarios en los puntos 1 a 13'],['8:00','LARGADA RUNNING 5K',1],
+const TL = [['5:30','Convocatoria, asistencia y polo STAFF'],['5:45','Briefing: puestos, WhatsApp y seguridad'],['6:00','Montaje de vallas, conos y señalización'],
+ ['6:45','Recorrido de verificación (Brandon + Nicolás)'],['7:15','Voluntarios en sus puestos'],['8:00','LARGADA RUNNING 5K',1],
  ['8:15','BUS 1 → Playa Sur con nadadores','bus'],['8:40','BUS 1 (2.ª salida) → nadadores que corrieron','bus'],['8:55','Cierre de ruta 5K; empieza el recojo'],
  ['9:00','LARGADA NATACIÓN 2K',1],['9:15','BUS 2 → Playa Sur con equipos de paddle','bus'],['9:50','Retorno de nadadores (bus 2)','bus'],
  ['10:10','Retorno de nadadores (bus 1)','bus'],['10:15','Premiación Running 5K'],['10:30','LARGADA PADDLE 4×1K',1],['10:45','Premiación Natación 2K'],
  ['11:35','Retorno de paddle al parque','bus'],['12:00','Premiación Paddle'],['13:00','Cierre del evento']];
+const START = {Running:'08:00','Natación':'09:00',Paddle:'10:30'};
 const LOCS = [['Parque El Tablista','Salida y meta 5K · festival · embarque de buses','https://maps.app.goo.gl/BcxbecmWPzLJokH7A'],
  ['Punto de buses · competencia en playa','Bajada para natación y paddle (Playa Sur)','https://maps.app.goo.gl/musN3HfyzSZC1NW29'],
  ['Punto de recojo','Referencia de Operaciones','https://maps.app.goo.gl/t1ZgaHZKvZVmq4ub7']];
 const EM = [['Médico del evento · ambulancia','Carlos Westri','968422973'],['SAMU · urgencias médicas','Línea nacional','106'],['Bomberos','Línea nacional','116'],['Policía Nacional','Línea nacional','105'],['Defensa Civil','Línea nacional','115']];
 const ORG = [['Producción general · Running 5K','Brandon Castellanos','960515630'],['Natación y paddle · área acuática','Jorge Lajara','926388030'],['Coordinación de voluntarios','Francesco','958718779'],['Director de Operaciones · buses','Gerardo Ramírez','958353892'],['Apoyo móvil de ruta','Nicolás Ríos','960682160']];
-const PTS = [[1,'Adrián Chininin','Curva norte de salida · luego cubre el 14'],[2,'Ariana Llerena','Cruce km1/km5 · separa carriles'],[3,'Dilan Sánchez','Laguna (km 1)'],[4,'Elizabeth','Paso km1 → km2'],[5,'Irvin','Km 2 · Las Redes'],[6,'Pierre','Horquilla Municipalidad'],[7,'Doménica Ortiz','Horquilla Municipalidad'],[8,'Luigui Nhy','Horquilla Municipalidad'],[9,'Sebastián Cruzas','Salida de la horquilla'],[10,'Yoser Joaquín Silva','Paso km2 → km3 · bajada de buses'],[11,'Manuel Villegas','Retorno km 3'],[12,'Susana','Retorno km 3'],[13,'Diana Capcha','Curva El Bufadero · hidratación'],[14,'Adrián Chininin','Malecón km 5']];
-const PTS2 = [['P','Erick Romero · Jesús Pacheco','Playa Sur con Jorge'],['M','Carlos Santamaría · Maju · Milagros López','Meta'],['B','Gerardo Ramírez · Paul','Embarque de buses'],['N','Nicolás Ríos','Apoyo móvil detrás del último corredor']];
-const FASE2 = ['Adrián (1) → cubre el punto 14','Elizabeth (4) → parte baja del km 4','Irvin (5) → unión km 4 / km 5','Pierre, Doménica, Luigui, Sebastián (6–9) → recojo de vallas desde el punto 4 hasta la curva 11–12','Yoser, Manuel, Susana (10–12) → bajan a Playa Sur con Jorge','Ariana, Dilan, Diana (2, 3, 13) → se quedan hasta el cierre','Malecón 12 → 14: sin vallas; lo barre el grupo de recojo'];
+const PTS = [[1,'Curva norte de salida (km 1)'],[2,'Cruce km1/km5 · separa carriles'],[3,'Laguna (km 1)'],[4,'Paso km1 → km2'],[5,'Km 2 · Las Redes'],[6,'Horquilla Municipalidad'],[7,'Horquilla Municipalidad'],[8,'Horquilla Municipalidad'],[9,'Salida de la horquilla'],[10,'Paso km2 → km3 · bajada de buses'],[11,'Retorno km 3'],[12,'Retorno km 3'],[13,'Curva El Bufadero · hidratación'],[14,'Malecón km 5 hacia meta']];
+const FASE2 = ['El voluntario del punto 1 pasa a cubrir el 14','Punto 4 → parte baja del km 4','Punto 5 → unión km 4 / km 5','Puntos 6 a 9 → recojo de vallas desde el punto 4 hasta la curva 11–12','Puntos 10 a 12 → bajan a Playa Sur a apoyar natación','Puntos 2, 3 y 13 → se quedan hasta el cierre','Malecón 12 → 14: sin vallas; lo barre el grupo de recojo'];
+const PRESETS = ['Se requiere apoyo de todos en Playa Sur','Todos a sus puestos','Reunión de staff en meta','Último corredor en ruta: inicia recojo','Bus saliendo en 5 minutos'];
 
-/* ---------- estado ---------- */
-let ME = null, TOKEN = store.get('af_token'), VIEW = 'home', DISC = 'Running', watchId = null, lastSent = 0, lastPos = null;
+let ME=null, TOKEN=store.get('af_token'), VIEW='home', DISC='Running', MODE='lista', watchId=null, lastSent=0, lastPos=null, audio=null;
+const ld = k => { try{ return new Set(JSON.parse(store.get(k)||'[]')); }catch(e){ return new Set(); } };
+let seenA=ld('af_seenA'), seenN=ld('af_seenN'), hiddenN=ld('af_hidN'), first=true, LAST=null;
+const isOrg = () => !!ME && (ME.level==='organizacion'||ME.level==='admin');
+const isAdm = () => !!ME && ME.level==='admin';
 
-$('#r-role').innerHTML = ROLES.map(r=>`<option>${esc(r)}</option>`).join('');
-$('#r-punto').innerHTML = PUESTOS.map(r=>`<option>${esc(r)}</option>`).join('');
-
-/* ---------- render estático ---------- */
 const hm = s => { const [h,m]=s.split(':').map(Number); return h*60+m; };
 function renderTL(){
-  const d=new Date(), now=d.getHours()*60+d.getMinutes(), isDay = d.getFullYear()===2026 && d.getMonth()===11 && d.getDate()===12;
+  const d=new Date(), now=d.getHours()*60+d.getMinutes(), isDay=d.getFullYear()===2026&&d.getMonth()===11&&d.getDate()===12;
   let cur=-1; TL.forEach((r,i)=>{ if(now>=hm(r[0])) cur=i; });
   $('#tl').innerHTML = TL.map((r,i)=>`<li class="${r[2]===1?'big':''} ${r[2]==='bus'?'bus':''} ${isDay&&i===cur?'now':''} ${isDay&&i<cur?'past':''}"><b>${r[0]}</b><span>${esc(r[1])}</span></li>`).join('');
 }
@@ -245,157 +259,218 @@ $('#locs').innerHTML = LOCS.map(l=>`<a class="card" style="display:block;color:v
 const cItem = (c,ic) => `<a class="c" href="tel:${tel(c[2])}"><i>${ic}</i><span><b>${esc(c[0])}</b><small>${esc(c[1])}</small></span><em>${esc(c[2].replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3'))}</em></a>`;
 $('#c-em').innerHTML = EM.map(c=>cItem(c,'!')).join('');
 $('#c-org').innerHTML = ORG.map(c=>cItem(c,c[1][0])).join('');
-$('#pts').innerHTML = PTS.map(p=>`<div class="pt" data-p="${p[0]}"><i>${p[0]}</i><div><b>${esc(p[1])}</b><div class="muted">${esc(p[2])}</div></div></div>`).join('');
-$('#pts2').innerHTML = PTS2.map(p=>`<div class="pt"><i style="background:var(--te);color:#032">${p[0]}</i><div><b>${esc(p[1])}</b><div class="muted">${esc(p[2])}</div></div></div>`).join('');
+$('#pts').innerHTML = PTS.map(p=>`<div class="pt"><i>${p[0]}</i><div><b>Punto ${p[0]}</b><div class="muted">${esc(p[1])}</div></div></div>`).join('');
 $('#fase2').innerHTML = FASE2.map(f=>`<li>${esc(f)}</li>`).join('');
-['Running','Natación','Paddle','Bus'].forEach(d=>{});
 $('#seg').innerHTML = [['Running','Running 5K'],['Natación','Natación 2K'],['Paddle','Paddle 4×1K'],['Bus','Lista de bus'],['','Todos']].map(s=>`<button data-d="${s[0]}">${s[1]}</button>`).join('');
+$('#presets').innerHTML = PRESETS.map(p=>`<button data-p="${esc(p)}">${esc(p)}</button>`).join('');
 
-/* ---------- navegación ---------- */
 function tabs(){
-  const t=[['home','⌂','Inicio'],['list','☰','Pruebas'],['puestos','◎','Puestos'],['contacts','✆','Contactos']];
-  if(ME?.is_admin) t.push(['admin','◉','Central']);
+  const t=[['home','⌂','Inicio'],['mapa','◎','Mapa'],['list','☰','Pruebas'],['puestos','⚑','Ruta'],['contacts','✆','Contactos']];
+  if(isAdm()) t.push(['admin','◉','Central']);
   $('#tabs').innerHTML = t.map(x=>`<button data-v="${x[0]}" class="${VIEW===x[0]?'on':''}"><b>${x[1]}</b>${x[2]}</button>`).join('');
 }
 function show(v){
-  VIEW=v; ['login','home','list','puestos','contacts','admin'].forEach(n=>$('#v-'+n).classList.toggle('hide',n!==v));
+  VIEW=v; ['login','home','mapa','list','puestos','contacts','admin'].forEach(n=>$('#v-'+n).classList.toggle('hide',n!==v));
   tabs(); window.scrollTo(0,0);
-  if(v==='list') search();
-  if(v==='admin') initMap();
+  if(v==='list') loadList();
+  if(v==='mapa') initMap();
   if(v==='home') renderTL();
+  if(v==='admin' && LAST) renderAdmin(LAST);
 }
-$('#alarm').addEventListener('click',()=>show('admin'));
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) show(b.dataset.v);});
+$('#alarm').addEventListener('click',()=>show(isAdm()?'admin':'mapa'));
+document.addEventListener('click',()=>{ if(!audio){ try{ audio=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } },{once:true});
 
-/* ---------- registro ---------- */
 $('#f-reg').addEventListener('submit', async e=>{
   e.preventDefault(); $('#r-err').textContent='';
-  const {data,error} = await SB.rpc('register',{p_code:$('#r-code').value.trim(),p_name:$('#r-name').value,p_phone:$('#r-phone').value,p_role:$('#r-role').value,p_punto:$('#r-punto').value,p_consent:$('#r-consent').checked});
-  if(error){ $('#r-err').textContent = error.message.includes('Código')?'Código de acceso incorrecto.':'No se pudo registrar: '+error.message; return; }
-  TOKEN=data.token; store.set('af_token',TOKEN); ME={...data, consent:$('#r-consent').checked}; enter();
+  const {data,error} = await rpc('register',{p_code:$('#r-code').value.trim().toUpperCase(),p_name:$('#r-name').value,p_phone:$('#r-phone').value,p_consent:$('#r-consent').checked});
+  if(error){ $('#r-err').textContent = String(error.message).includes('Código')?'Código de acceso incorrecto.':'No se pudo registrar: '+error.message; return; }
+  TOKEN=data.token; store.set('af_token',TOKEN); ME=data; enter();
 });
 async function boot(){
   if(!TOKEN) return show('login');
-  const {data,error}=await SB.rpc('me',{p_token:TOKEN});
-  if(error){ store.del('af_token'); TOKEN=null; return show('login'); }
+  const {data,error}=await rpc('me',{p_token:TOKEN});
+  if(error){ if(String(error.message).includes('Sesión')){ store.del('af_token'); TOKEN=null; } return show('login'); }
   ME=data; enter();
 }
-function enter(){
-  $('#who').innerHTML = `<b style="color:var(--ink)">${esc(ME.name)}</b><br>${esc(ME.punto||ME.role||'')}${ME.is_admin?' · <span class="chip" style="background:var(--am);color:#052F35">Central</span>':''}`;
-  $('#tabs').classList.remove('hide'); $('#sos').classList.remove('hide');
-  const n = parseInt(String(ME.punto||'').replace('Punto ',''));
-  $('#mi-puesto').innerHTML = `<b style="font-size:20px">${esc(ME.punto||'Sin asignar')}</b><div class="muted">${esc(ME.role||'')}</div>`;
-  document.querySelectorAll('.pt').forEach(p=>p.classList.toggle('me', +p.dataset.p===n));
-  show(ME.is_admin?'admin':'home');
-  if(ME.consent) startLoc(); else locUI();
-  if(ME.is_admin) poll();
+function head(){ $('#who').innerHTML = `<b style="color:var(--ink)">${esc(ME.name)}</b><br><span class="chip lv-${ME.level}">${LV[ME.level]}</span>`; }
+function roleUI(){
+  $('#mode').classList.toggle('hide',!isOrg());
+  $('#ptxt').textContent = isOrg() ? 'Organización: toca “Llegó” para registrar la hora de llegada. Toca dos veces la hora para anularla.' : 'Los voluntarios ven nombre, DNI y número de kit.';
 }
-$('#who').addEventListener('click',()=>{ if(ME && window.confirmLogout!==1){ window.confirmLogout=1; toast('Toca de nuevo tu nombre para cerrar sesión'); setTimeout(()=>window.confirmLogout=0,3000); } else if(ME){ store.del('af_token'); location.reload(); } });
+function enter(){
+  head(); roleUI(); $('#tabs').classList.remove('hide'); $('#sos').classList.remove('hide');
+  show(isAdm()?'admin':'home');
+  if(ME.consent) startLoc(); else locUI();
+  sync();
+}
+let logoutArm=0;
+$('#who').addEventListener('click',()=>{ if(!ME) return; if(!logoutArm){ logoutArm=1; toast('Toca de nuevo tu nombre para cerrar sesión'); setTimeout(()=>logoutArm=0,3000); } else { store.del('af_token'); location.reload(); } });
 
-/* ---------- ubicación ---------- */
 function locUI(msg){
   const on = watchId!==null;
-  $('#loc-txt').innerHTML = msg || (on ? (lastPos?`<span class="chip ok">Compartiendo</span> precisión ±${Math.round(lastPos.coords.accuracy)} m`:'<span class="chip ok">Buscando señal…</span>') : '<span class="chip off">Desactivada</span> La central no ve tu posición.');
+  $('#loc-txt').innerHTML = msg || (on ? (lastPos?`<span class="chip ok">Compartiendo</span> ±${Math.round(lastPos.coords.accuracy)} m`:'<span class="chip ok">Buscando señal…</span>') : '<span class="chip off">Desactivada</span> El equipo no ve tu posición.');
   $('#loc-btn').textContent = on?'Detener':'Activar';
 }
+function sendLoc(p){ lastSent=Date.now(); rpc('update_location',{p_token:TOKEN,p_lat:p.coords.latitude,p_lng:p.coords.longitude,p_acc:p.coords.accuracy}); }
 function startLoc(){
   if(!('geolocation' in navigator)) return locUI('Este teléfono no permite ubicación.');
-  watchId = navigator.geolocation.watchPosition(p=>{
-    lastPos=p; locUI();
-    if(Date.now()-lastSent>15000){ lastSent=Date.now(); SB.rpc('update_location',{p_token:TOKEN,p_lat:p.coords.latitude,p_lng:p.coords.longitude,p_acc:p.coords.accuracy}); }
-  }, err=>{ locUI('<span class="chip off">Sin permiso</span> Activa la ubicación del navegador para esta página.'); navigator.geolocation.clearWatch(watchId); watchId=null; $('#loc-btn').textContent='Reintentar'; },
-  {enableHighAccuracy:true,maximumAge:10000,timeout:30000});
+  watchId = navigator.geolocation.watchPosition(p=>{ lastPos=p; locUI(); if(Date.now()-lastSent>12000) sendLoc(p); },
+    ()=>{ if(watchId!==null) navigator.geolocation.clearWatch(watchId); watchId=null; locUI('<span class="chip off">Sin permiso</span> Permite la ubicación para esta página en tu navegador.'); $('#loc-btn').textContent='Reintentar'; },
+    {enableHighAccuracy:true,maximumAge:10000,timeout:30000});
   locUI();
 }
 $('#loc-btn').addEventListener('click', async ()=>{
-  if(watchId!==null){ navigator.geolocation.clearWatch(watchId); watchId=null; locUI(); return; }
-  if(!ME.consent){ ME.consent=true; await SB.rpc('update_profile',{p_token:TOKEN,p_role:ME.role,p_punto:ME.punto,p_consent:true}); }
+  if(watchId!==null){ navigator.geolocation.clearWatch(watchId); watchId=null; locUI(); await rpc('set_consent',{p_token:TOKEN,p_consent:false}); ME.consent=false; return; }
+  if(!ME.consent){ await rpc('set_consent',{p_token:TOKEN,p_consent:true}); ME.consent=true; }
   startLoc();
 });
+setInterval(()=>{ if(watchId!==null && lastPos && Date.now()-lastSent>45000) sendLoc(lastPos); },15000);
 
-/* ---------- participantes ---------- */
 let qT;
-$('#seg').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; DISC=b.dataset.d; search();});
-$('#q').addEventListener('input',()=>{clearTimeout(qT); qT=setTimeout(search,250);});
-async function search(){
-  document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.d===DISC));
-  const {data,error}=await SB.rpc('search_participants',{p_token:TOKEN,p_disc:DISC||null,p_q:$('#q').value.trim()});
-  if(error){ $('#lcount').textContent='No se pudo cargar la lista.'; return; }
-  $('#lcount').textContent = `${data.length} resultado${data.length===1?'':'s'}`;
-  $('#plist').innerHTML = data.map(p=>`<li><div><b>${esc(p.nombre)}</b>${p.obs?`<span class="tag">${esc(p.obs)}</span>`:''}<div class="muted">${esc(DISC?'':p.disciplina+' · ')}${p.dni?'DNI '+esc(p.dni):''}${p.telefono?` · <a href="tel:${tel(p.telefono)}">${esc(p.telefono)}</a>`:''}</div></div>${p.kit?`<div class="k">Kit<b>${esc(p.kit)}</b></div>`:''}</li>`).join('') || '<li class="muted">Sin resultados.</li>';
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; DISC=b.dataset.d; loadList();});
+$('#mode').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; MODE=b.dataset.m; loadList();});
+$('#q').addEventListener('input',()=>{clearTimeout(qT); qT=setTimeout(loadList,250);});
+function elapsed(disc,t){
+  if(!START[disc]) return '';
+  const d=new Date(t), s=new Date(d); const [h,m]=START[disc].split(':').map(Number); s.setHours(h,m,0,0);
+  const sec=Math.round((d-s)/1000); if(sec<0||sec>6*3600) return '';
+  const H=Math.floor(sec/3600), M=Math.floor(sec/60)%60, S=sec%60;
+  return (H?H+':'+String(M).padStart(2,'0'):M)+':'+String(S).padStart(2,'0');
 }
+async function loadList(){
+  document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.d===DISC));
+  document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===MODE));
+  const llegadas = isOrg() && MODE==='llegadas';
+  $('#q').classList.toggle('hide',llegadas);
+  if(llegadas){
+    if(!DISC || DISC==='Bus'){ DISC='Running'; return loadList(); }
+    const {data,error}=await rpc('arrivals',{p_token:TOKEN,p_disc:DISC});
+    if(error){ $('#lcount').textContent='No se pudo cargar.'; return; }
+    $('#lcount').textContent = `${data.length} llegada${data.length===1?'':'s'} · ${DISC} · largada ${START[DISC]} · tiempo desde la largada`;
+    $('#plist').innerHTML = data.map((p,i)=>`<li><span class="pos">${i+1}</span><div style="flex:1"><b>${esc(p.nombre)}</b><div class="muted">Kit ${esc(p.kit||'—')} · DNI ${esc(p.dni||'—')} · registró ${esc(p.by_name||'')}</div></div><div class="k">${hhmm(p.at)}<b>${elapsed(DISC,p.at)}</b></div></li>`).join('') || '<li class="muted">Aún no hay llegadas.</li>';
+    return;
+  }
+  const {data,error}=await rpc('search_participants',{p_token:TOKEN,p_disc:DISC||null,p_q:$('#q').value.trim()});
+  if(error){ $('#lcount').textContent='No se pudo cargar la lista.'; return; }
+  const n=data.filter(p=>p.llegada).length;
+  $('#lcount').textContent = `${data.length} participante${data.length===1?'':'s'}${isOrg()&&DISC&&DISC!=='Bus'?` · ${n} llegaron`:''}`;
+  $('#plist').innerHTML = data.map(p=>{
+    const arr = isOrg() && p.disciplina!=='Bus' ? (p.llegada
+      ? `<button class="btn ok sm arr" data-undo="${p.id}">✓ ${hhmm(p.llegada).slice(0,5)}</button>`
+      : `<button class="btn sm arr" data-arr="${p.id}">Llegó</button>`) : '';
+    return `<li><div style="flex:1"><b>${esc(p.nombre)}</b>${p.obs?`<span class="tag">${esc(p.obs)}</span>`:''}
+      <div class="muted">${DISC?'':esc(p.disciplina)+' · '}DNI ${esc(p.dni||'—')} · Kit <b style="color:var(--am)">${esc(p.kit||'—')}</b>${p.telefono?` · <a href="tel:${tel(p.telefono)}">${esc(p.telefono)}</a>`:''}</div></div>${arr}</li>`;
+  }).join('') || '<li class="muted">Sin resultados.</li>';
+}
+let undoArm=null;
+$('#plist').addEventListener('click', async e=>{
+  const a=e.target.closest('[data-arr]'), u=e.target.closest('[data-undo]');
+  if(a){ a.disabled=true; const {error}=await rpc('mark_arrival',{p_token:TOKEN,p_id:+a.dataset.arr,p_undo:false}); toast(error?'No se pudo registrar':'Llegada registrada'); loadList(); }
+  if(u){ if(undoArm!==u.dataset.undo){ undoArm=u.dataset.undo; toast('Toca otra vez para anular la llegada'); setTimeout(()=>undoArm=null,3000); return; }
+    undoArm=null; await rpc('mark_arrival',{p_token:TOKEN,p_id:+u.dataset.undo,p_undo:true}); toast('Llegada anulada'); loadList(); }
+});
 
-/* ---------- SOS ---------- */
 let KIND='emergencia';
-$('#sos').addEventListener('click',()=>{ $('#sheet').classList.add('on'); $('#s-after').classList.add('hide'); $('#s-send').disabled=false; selKind('emergencia'); if(watchId===null && ME.consent!==false) startLoc(); });
+$('#sos').addEventListener('click',()=>{ $('#sheet').classList.add('on'); $('#s-after').classList.add('hide'); $('#s-send').disabled=false; selKind('emergencia'); });
 function selKind(k){ KIND=k; document.querySelectorAll('#kinds button').forEach(b=>b.classList.toggle('sel',b.dataset.k===k)); }
 $('#kinds').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) selKind(b.dataset.k);});
 $('#s-cancel').addEventListener('click',()=>$('#sheet').classList.remove('on'));
 $('#sheet').addEventListener('click',e=>{ if(e.target.id==='sheet') $('#sheet').classList.remove('on'); });
 $('#s-send').addEventListener('click', async ()=>{
   $('#s-send').disabled=true;
-  const getPos = () => new Promise(r=>{ if(lastPos && Date.now()-lastPos.timestamp<60000) return r(lastPos);
-    if(!navigator.geolocation) return r(null); navigator.geolocation.getCurrentPosition(p=>r(p),()=>r(null),{enableHighAccuracy:true,timeout:8000}); });
-  const p = await getPos(); const note=$('#s-note').value.trim();
-  const {error}=await SB.rpc('send_alert',{p_token:TOKEN,p_kind:KIND,p_note:note,p_lat:p?.coords.latitude??null,p_lng:p?.coords.longitude??null});
+  const p = await new Promise(r=>{ if(lastPos && Date.now()-lastPos.timestamp<60000) return r(lastPos);
+    if(!navigator.geolocation) return r(null); navigator.geolocation.getCurrentPosition(r,()=>r(null),{enableHighAccuracy:true,timeout:8000}); });
+  const note=$('#s-note').value.trim();
+  const {error}=await rpc('send_alert',{p_token:TOKEN,p_kind:KIND,p_note:note,p_lat:p?p.coords.latitude:null,p_lng:p?p.coords.longitude:null});
   if(error){ toast('No se pudo enviar. Llama a Gerardo: 958 353 892',5000); $('#s-send').disabled=false; return; }
   const g = p?` https://maps.google.com/?q=${p.coords.latitude.toFixed(6)},${p.coords.longitude.toFixed(6)}`:'';
-  $('#s-wa').href = 'https://wa.me/51958353892?text='+encodeURIComponent(`ÁMBAR FEST · ${KIND.toUpperCase()} · ${ME.name} (${ME.punto||'sin puesto'}): ${note||'sin detalle'}.${g}`);
+  $('#s-wa').href = 'https://wa.me/51958353892?text='+encodeURIComponent(`ÁMBAR FEST · ${KIND.toUpperCase()} · ${ME.name}: ${note||'sin detalle'}.${g}`);
   $('#s-after').classList.remove('hide'); $('#s-note').value=''; toast('Alerta enviada a la central');
 });
 
-/* ---------- central ---------- */
-let map, layer, seen = new Set(JSON.parse(store.get('af_seen')||'[]')), first=true, audio=null;
-function initMap(){
-  if(map){ setTimeout(()=>map.invalidateSize(),100); return; }
-  map = L.map('map').setView([-12.392,-76.779],15);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
-  layer = L.layerGroup().addTo(map);
-  setTimeout(()=>map.invalidateSize(),150);
-}
-$('#snd-btn').addEventListener('click',()=>{
-  try{ audio = new (window.AudioContext||window.webkitAudioContext)(); beep(); }catch(e){}
-  if('Notification' in window) Notification.requestPermission();
-  $('#snd-btn').textContent='Sonido activo ✓';
-});
-function beep(){ if(!audio) return; [0,0.35,0.7].forEach(t=>{ const o=audio.createOscillator(), g=audio.createGain(); o.frequency.value=880; o.connect(g); g.connect(audio.destination); g.gain.setValueAtTime(0.3,audio.currentTime+t); o.start(audio.currentTime+t); o.stop(audio.currentTime+t+0.25); }); }
+function beep(n=3){ if(!audio) return; try{ audio.resume(); for(let i=0;i<n;i++){ const o=audio.createOscillator(), g=audio.createGain(); o.frequency.value=880; o.connect(g); g.connect(audio.destination); const t=audio.currentTime+i*0.35; g.gain.setValueAtTime(0.3,t); o.start(t); o.stop(t+0.25); } }catch(e){} }
+function buzz(){ try{ navigator.vibrate && navigator.vibrate([400,200,400]); }catch(e){} }
+function notify(t,b){ try{ if('Notification' in window && Notification.permission==='granted') new Notification(t,{body:b,icon:'icon.png'}); }catch(e){} }
 const ago = t => { if(!t) return 'sin ubicación'; const m=Math.round((Date.now()-new Date(t))/60000); return m<1?'hace segundos':m<60?`hace ${m} min`:`hace ${Math.round(m/60)} h`; };
-const KCOL = {emergencia:'#E5484D',urgencia:'#D9822B',apoyo:'#2F7FA8'};
-async function poll(){
-  if(!ME?.is_admin) return;
-  const {data,error}=await SB.rpc('admin_overview',{p_token:TOKEN});
-  setTimeout(poll,7000);
-  if(error){ $('#adm-upd').textContent='Sin conexión, reintentando…'; return; }
-  $('#adm-upd').textContent='Actualizado '+new Date().toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
-  const open = data.alerts.filter(a=>!a.resolved_at);
-  const fresh = open.filter(a=>!seen.has(a.id));
-  if(fresh.length && !first){
-    beep(); try{navigator.vibrate?.([400,200,400,200,400])}catch(e){}
-    fresh.forEach(a=>{ try{ if(Notification.permission==='granted') new Notification(`${a.kind.toUpperCase()} · ${a.name}`,{body:`${a.punto||''} ${a.note||''}`}); }catch(e){} });
+const live = t => !!t && Date.now()-new Date(t) < 180000;
+
+let map, layer, fitted=false;
+function initMap(){
+  if(!map){
+    map = L.map('map').setView([-12.392,-76.779],15);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+    layer = L.layerGroup().addTo(map);
   }
-  fresh.forEach(a=>seen.add(a.id)); store.set('af_seen',JSON.stringify([...seen])); first=false;
-  const al=$('#alarm'); const em=open.filter(a=>a.kind==='emergencia');
-  al.style.display = em.length?'block':'none';
-  al.textContent = em.length?`⚠ ${em.length} EMERGENCIA${em.length>1?'S':''} ABIERTA${em.length>1?'S':''} · ${em.map(a=>a.name).join(', ')}`:'';
-  $('#alerts').innerHTML = data.alerts.map(a=>`<div class="al ${a.kind} ${a.resolved_at?'done':''}">
-    <div class="row" style="align-items:center"><div><b style="color:${KCOL[a.kind]}">${a.kind.toUpperCase()}</b> · <b>${esc(a.name)}</b> <span class="muted">${esc(a.punto||'')}</span>
-    <div>${esc(a.note||'Sin detalle')}</div><div class="muted">${new Date(a.created_at).toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit'})} · ${a.resolved_at?'atendida por '+esc(a.resolved_by):'ABIERTA'}</div></div>
-    <div style="flex:0 0 auto;display:flex;gap:6px;flex-wrap:wrap">${a.phone?`<a class="btn sec" href="tel:${tel(a.phone)}">Llamar</a>`:''}${a.lat?`<button class="btn sec" data-go="${a.lat},${a.lng}">Ver</button>`:''}${a.resolved_at?'':`<button class="btn" data-res="${a.id}">Atendida</button>`}</div></div></div>`).join('') || '<p class="muted">Sin alertas.</p>';
-  $('#staff').innerHTML = data.staff.map(s=>`<li><span class="dot" style="background:${s.loc_at&&Date.now()-new Date(s.loc_at)<180000?'#2BB3A0':'#567'}"></span><div><b>${esc(s.name)}</b>${s.is_admin?'<span class="tag">central</span>':''}<div class="muted">${esc(s.punto||'')} · ${esc(s.role||'')} · ${s.consent?ago(s.loc_at):'no comparte ubicación'}</div></div><div class="k">${s.phone?`<a href="tel:${tel(s.phone)}">${esc(s.phone)}</a>`:''}${s.lat?`<br><a href="#" data-go="${s.lat},${s.lng}">ver</a>`:''}</div></li>`).join('') || '<li class="muted">Nadie registrado aún.</li>';
-  if(map){
-    layer.clearLayers();
-    data.staff.filter(s=>s.lat).forEach(s=>{
-      const live = Date.now()-new Date(s.loc_at)<180000;
-      L.circleMarker([s.lat,s.lng],{radius:8,color:'#fff',weight:2,fillColor:live?'#2BB3A0':'#6b7f84',fillOpacity:1}).bindTooltip(`${s.name} · ${s.punto||''} · ${ago(s.loc_at)}`).addTo(layer);
-    });
-    open.filter(a=>a.lat).forEach(a=>{
-      L.circleMarker([a.lat,a.lng],{radius:16,color:'#fff',weight:3,fillColor:KCOL[a.kind],fillOpacity:.9}).bindPopup(`<b>${a.kind.toUpperCase()}</b><br>${esc(a.name)}<br>${esc(a.note||'')}`).addTo(layer);
-    });
-  }
+  setTimeout(()=>{ map.invalidateSize(); if(LAST) drawMap(LAST); },150);
 }
-document.addEventListener('click',e=>{
-  const g=e.target.closest('[data-go]'); if(g){ e.preventDefault(); show('admin'); const [la,ln]=g.dataset.go.split(',').map(Number); setTimeout(()=>map.setView([la,ln],18),200); }
-  const r=e.target.closest('[data-res]'); if(r){ SB.rpc('resolve_alert',{p_token:TOKEN,p_id:+r.dataset.res}); r.disabled=true; r.textContent='✓'; }
+function drawMap(d){
+  if(!map) return; layer.clearLayers(); const pts=[];
+  d.team.forEach(s=>{ pts.push([s.lat,s.lng]);
+    L.circleMarker([s.lat,s.lng],{radius:9,color:'#fff',weight:2,fillColor:live(s.loc_at)?LVCOL[s.level]:'#6b7f84',fillOpacity:1})
+     .bindTooltip(esc(s.name),{permanent:d.team.length<=25,direction:'top',offset:[0,-8]})
+     .bindPopup(`<b>${esc(s.name)}</b><br>${LV[s.level]} · ${ago(s.loc_at)}${s.phone?`<br><a href="tel:${tel(s.phone)}">${esc(s.phone)}</a>`:''}`).addTo(layer); });
+  d.alerts.filter(a=>!a.resolved_at&&a.lat).forEach(a=>{ pts.push([a.lat,a.lng]);
+    L.circleMarker([a.lat,a.lng],{radius:16,color:'#fff',weight:3,fillColor:KCOL[a.kind],fillOpacity:.9}).bindPopup(`<b>${a.kind.toUpperCase()}</b><br>${esc(a.name||'')}<br>${esc(a.note||'')}`).addTo(layer); });
+  if(pts.length && !fitted){ map.fitBounds(pts,{padding:[40,40],maxZoom:17}); fitted=true; }
+  $('#map-txt').textContent = `${d.team.length} persona${d.team.length===1?'':'s'} compartiendo ubicación · se actualiza solo`;
+}
+function renderNotices(d){
+  const list=d.notices.filter(n=>!hiddenN.has(n.id));
+  $('#notices').innerHTML = list.map(n=>`<div class="notice ${n.level==='urgente'?'urgente':''}"><span>📣 ${esc(n.msg)}<small>${esc(n.by_name||'Central')} · ${hhmm(n.created_at).slice(0,5)}</small></span><button data-hide="${n.id}" aria-label="Ocultar">✕</button></div>`).join('');
+  const fresh=d.notices.filter(n=>!seenN.has(n.id));
+  if(fresh.length && !first){ beep(fresh.some(n=>n.level==='urgente')?4:2); buzz(); fresh.forEach(n=>notify('Aviso Ámbar Fest',n.msg)); }
+  fresh.forEach(n=>seenN.add(n.id)); store.set('af_seenN',JSON.stringify([...seenN]));
+}
+$('#notices').addEventListener('click',e=>{const b=e.target.closest('[data-hide]'); if(!b) return; hiddenN.add(+b.dataset.hide); store.set('af_hidN',JSON.stringify([...hiddenN])); if(LAST) renderNotices(LAST);});
+function renderAlarm(d){
+  const open=d.alerts.filter(a=>!a.resolved_at), em=open.filter(a=>a.kind==='emergencia');
+  const al=$('#alarm'); al.classList.toggle('hide',!isOrg()||!open.length);
+  al.textContent = em.length ? `⚠ ${em.length} EMERGENCIA${em.length>1?'S':''} ABIERTA${em.length>1?'S':''} · ${em.map(a=>a.name).join(', ')}` : `${open.length} alerta${open.length>1?'s':''} abierta${open.length>1?'s':''} · toca para ver`;
+  al.style.animation = em.length ? '' : 'none';
+  const fresh=open.filter(a=>!seenA.has(a.id));
+  if(fresh.length && !first && isOrg()){ beep(4); buzz(); fresh.forEach(a=>notify(`${a.kind.toUpperCase()} · ${a.name}`,a.note||'')); }
+  fresh.forEach(a=>seenA.add(a.id)); store.set('af_seenA',JSON.stringify([...seenA]));
+}
+function renderAdmin(d){
+  if(!isAdm()) return;
+  $('#adm-upd').textContent='Actualizado '+hhmm(new Date());
+  $('#alerts').innerHTML = d.alerts.map(a=>`<div class="al ${a.kind} ${a.resolved_at?'done':''}">
+    <div><b style="color:${KCOL[a.kind]}">${a.kind.toUpperCase()}</b> · <b>${esc(a.name||'(registro eliminado)')}</b></div>
+    <div>${esc(a.note||'Sin detalle')}</div><div class="muted">${hhmm(a.created_at).slice(0,5)} · ${a.resolved_at?'apagada por '+esc(a.resolved_by):'ABIERTA'}</div>
+    <div class="row" style="margin-top:8px">${a.phone?`<a class="btn sec sm" href="tel:${tel(a.phone)}">Llamar</a>`:''}${a.lat?`<button class="btn sec sm" data-go="${a.lat},${a.lng}">Ver en mapa</button>`:''}${a.resolved_at?'':`<button class="btn sm" data-res="${a.id}">Apagar alerta</button>`}</div></div>`).join('') || '<p class="muted">Sin alertas.</p>';
+  const c={voluntario:0,organizacion:0,admin:0}; d.staff.forEach(s=>c[s.level]++);
+  $('#st-sum').textContent = `${d.staff.length} registrados · ${c.voluntario} voluntarios · ${c.organizacion} organización · ${c.admin} administradores`;
+  $('#staff').innerHTML = d.staff.map(s=>`<li><span class="dot" style="background:${live(s.loc_at)?LVCOL[s.level]:'#567'}"></span><div style="flex:1"><b>${esc(s.name)}</b> <span class="chip lv-${s.level}">${LV[s.level]}</span>
+    <div class="muted">${s.phone?`<a href="tel:${tel(s.phone)}">${esc(s.phone)}</a> · `:''}${s.consent?ago(s.loc_at):'no comparte ubicación'} · registro ${hhmm(s.created_at).slice(0,5)}</div></div>
+    <button class="btn ghost sm" data-del="${s.id}">Eliminar</button></li>`).join('') || '<li class="muted">Nadie registrado aún.</li>';
+}
+async function sync(){
+  const {data,error}=await rpc('sync',{p_token:TOKEN});
+  setTimeout(sync, isOrg()?6000:9000);
+  if(error){ if(String(error.message).includes('Sesión')){ store.del('af_token'); location.reload(); } return; }
+  LAST=data;
+  if(data.me.level!==ME.level){ ME.level=data.me.level; head(); roleUI(); tabs(); }
+  renderNotices(data); renderAlarm(data); drawMap(data);
+  if(VIEW==='admin') renderAdmin(data);
+  first=false;
+}
+$('#snd-btn').addEventListener('click',()=>{ try{ audio = audio || new (window.AudioContext||window.webkitAudioContext)(); beep(1); }catch(e){} if('Notification' in window) Notification.requestPermission(); $('#snd-btn').textContent='Sonido activo ✓'; });
+$('#presets').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) $('#n-msg').value=b.dataset.p;});
+$('#n-send').addEventListener('click', async ()=>{
+  const m=$('#n-msg').value.trim(); if(!m) return toast('Escribe el aviso');
+  const {error}=await rpc('post_notice',{p_token:TOKEN,p_msg:m,p_level:$('#n-lv').value});
+  if(error) return toast('No se pudo enviar: '+error.message,4000);
+  $('#n-msg').value=''; toast('Aviso enviado a todos');
+});
+$('#n-clear').addEventListener('click', async ()=>{ const {error}=await rpc('clear_notice',{p_token:TOKEN,p_id:null}); toast(error?'No se pudo: '+error.message:'Avisos retirados'); });
+$('#a-off').addEventListener('click', async ()=>{ const {error}=await rpc('resolve_alert',{p_token:TOKEN,p_id:null}); toast(error?'No se pudo: '+error.message:'Todas las alertas apagadas'); });
+let delArm=null;
+document.addEventListener('click', async e=>{
+  const g=e.target.closest('[data-go]'); if(g){ e.preventDefault(); show('mapa'); const [la,ln]=g.dataset.go.split(',').map(Number); setTimeout(()=>{ fitted=true; map.setView([la,ln],18); },300); return; }
+  const r=e.target.closest('[data-res]'); if(r){ r.disabled=true; const {error}=await rpc('resolve_alert',{p_token:TOKEN,p_id:+r.dataset.res}); toast(error?'No se pudo: '+error.message:'Alerta apagada'); return; }
+  const d=e.target.closest('[data-del]'); if(d){ if(delArm!==d.dataset.del){ delArm=d.dataset.del; d.textContent='¿Confirmar?'; d.classList.add('red'); setTimeout(()=>{delArm=null;},4000); return; }
+    delArm=null; d.disabled=true; const {error}=await rpc('delete_staff',{p_token:TOKEN,p_id:d.dataset.del}); toast(error?'No se pudo: '+error.message:'Registro eliminado'); }
 });
 setInterval(()=>{ if(VIEW==='home') renderTL(); },60000);
 boot();
